@@ -16,7 +16,7 @@
 </head>
 <body>
     <div id="app">
-        <header style="display: flex; align-items: center; justify-content: center; gap: 1rem;">
+        <header id="mobile-header" style="display: flex; align-items: center; justify-content: center; gap: 1rem;">
             <img src="/assets/icons/logo.png" alt="Logo Prép'Concours" style="height: 40px; width: auto; border-radius: 8px;">
             <h1 style="margin: 0;">PRÉP'CONCOURS</h1>
         </header>
@@ -64,6 +64,10 @@
         </main>
 
         <nav class="nav-bottom">
+            <div class="desktop-logo">
+                <img src="/assets/icons/logo.png" alt="Logo">
+                <h2>PRÉP'CONCOURS</h2>
+            </div>
             <div class="nav-item active" onclick="app.navigateTo('dashboard')">
                 <i class="fas fa-home"></i>
                 <span>Accueil</span>
