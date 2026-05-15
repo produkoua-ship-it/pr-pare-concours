@@ -96,32 +96,62 @@ export const AIUtils = {
     },
 
     async getPedagogicalResponse(question, lessonContext) {
+        const apiKey = "AIzaSyBjbFvGM7QXZpizg4aKUeaUQMaDYr5T3RQ";
+        const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=${apiKey}`;
+
+        // Get context from local JSON
         const results = await this.askQuestion(question);
         const relatedText = results.length > 0 ? results[0].content.join(' ') : "";
-        const q = this.normalize(question);
-        
-        if (q.includes("expliquer") || q.includes("comprends pas") || q.includes("simple")) {
-            if (relatedText) {
-                return `Bien sûr ! Dans ce cours sur <strong>${lessonContext}</strong>, ce qu'il faut retenir c'est :<br><br>
-                        ${relatedText.substring(0, 300)}...<br><br>
-                        En d'autres termes, imagine que c'est une règle de base pour organiser la société. Est-ce que cela t'aide ?`;
+
+        const prompt = `Tu es un professeur bienveillant et expert préparant un candidat au Concours d'Adjoint Administratif en Côte d'Ivoire. 
+Le chapitre actuellement étudié par l'élève est : "${lessonContext}".
+Voici un extrait de son support de cours officiel : "${relatedText.substring(0, 600)}".
+
+L'élève te pose cette question précise : "${question}".
+
+Ta mission :
+1. Répondre directement à la question de manière très pédagogique et simple à comprendre.
+2. Utiliser un exemple concret ou une analogie (idéalement liée à l'administration ivoirienne).
+3. Rester encourageant.
+
+Contraintes de format (TRÈS IMPORTANT) :
+- Formate ta réponse UNIQUEMENT en HTML basique (utilise <br> pour les sauts de ligne, <strong> pour mettre en valeur les mots importants).
+- N'utilise JAMAIS la syntaxe Markdown (pas de ** ou de ##).
+- NE METS PAS ta réponse dans un bloc de code HTML (n'écris jamais \`\`\`html). Renvoie le texte directement.
+- Reste concis (2 à 3 petits paragraphes maximum).`;
+
+        try {
+            const response = await fetch(endpoint, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    contents: [{
+                        parts: [{
+                            text: prompt
+                        }]
+                    }]
+                })
+            });
+
+            if (!response.ok) {
+                console.error("API Error", response.status);
+                return "Je suis désolé, je rencontre une surcharge technique. Prenez une grande respiration et réessayez dans quelques instants.";
             }
-            return `Je vais t'aider à comprendre <strong>${lessonContext}</strong>. <br><br>
-                    C'est un point essentiel du concours d'Adjoint Administratif. Peux-tu me préciser quel passage exact te semble difficile ? Je suis là pour vulgariser les termes techniques.`;
+
+            const data = await response.json();
+            if (data.candidates && data.candidates[0].content.parts[0].text) {
+                let htmlText = data.candidates[0].content.parts[0].text;
+                // Nettoyage au cas où l'IA renvoie quand même des balises de code
+                htmlText = htmlText.replace(/```html/g, '').replace(/```/g, '');
+                return htmlText;
+            }
+            
+            return "Désolé, je n'ai pas pu formuler une réponse claire.";
+        } catch (error) {
+            console.error("Gemini API Error:", error);
+            return "Impossible de me connecter. Vérifiez que votre connexion internet est active et que la clé API est valide.";
         }
-        
-        if (q.includes("exemple") || q.includes("concret")) {
-            return `Pour illustrer ce point sur <strong>${lessonContext}</strong>, prenons un exemple concret de la vie d'un citoyen ou d'une mairie en Côte d'Ivoire. <br><br>
-                    C'est souvent ainsi que les questions sont posées à l'examen !`;
-        }
-        
-        if (results.length > 0) {
-            return `Voici ce que dit le programme officiel sur ce point :<br><br>
-                    "${results[0].content.join(' ').substring(0, 400)}..."<br><br>
-                    C'est un passage très important à mémoriser pour l'épreuve écrite.`;
-        }
-        
-        return `C'est une excellente question sur <strong>${lessonContext}</strong> ! <br><br>
-                En tant que professeur, je te conseille de bien relire ce chapitre. Si ta question porte sur un terme précis, n'hésite pas à me le redemander.`;
     }
 };
