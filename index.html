@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prép'Concours - Adjoint Administratif</title>
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="icon" href="/assets/icons/icon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="/assets/icons/icon-192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1a237e">
+</head>
+<body>
+    <div id="app">
+        <header style="display: flex; align-items: center; justify-content: center; gap: 1rem;">
+            <img src="/assets/icons/logo.png" alt="Logo Prép'Concours" style="height: 40px; width: auto; border-radius: 8px;">
+            <h1 style="margin: 0;">PRÉP'CONCOURS</h1>
+        </header>
+
+        <main class="container" id="main-content">
+            <!-- Content will be injected here -->
+            <div class="welcome-section fade-in">
+                <h2>Bonjour, Futur Adjoint !</h2>
+                <p>Prêt pour votre session de révision d'aujourd'hui ?</p>
+            </div>
+
+            <div class="stats-grid fade-in">
+                <div class="stat-card">
+                    <div class="value" id="stat-progress">0%</div>
+                    <div class="label">Progression Totale</div>
+                </div>
+                <div class="stat-card">
+                    <div class="value" id="stat-score">--</div>
+                    <div class="label">Moyenne Quiz</div>
+                </div>
+            </div>
+
+            <div class="menu-grid fade-in">
+                <div class="menu-item opaj" onclick="app.navigateTo('opaj')">
+                    <i class="fas fa-balance-scale fa-2x" style="color: #1e88e5;"></i>
+                    <h3>Cours OPAJ</h3>
+                    <p>Organisation Politique, Administrative et Judiciaire de CI.</p>
+                </div>
+                <div class="menu-item french" onclick="app.navigateTo('french')">
+                    <i class="fas fa-pen-nib fa-2x" style="color: #e53935;"></i>
+                    <h3>Mise au Net</h3>
+                    <p>Orthographe, Grammaire et Conjugaison française.</p>
+                </div>
+                <div class="menu-item exam" onclick="app.navigateTo('exam')">
+                    <i class="fas fa-file-signature fa-2x" style="color: #43a047;"></i>
+                    <h3>Simulation Examen</h3>
+                    <p>Testez vos connaissances en conditions réelles.</p>
+                </div>
+                <div class="menu-item ai" onclick="app.navigateTo('ai')">
+                    <i class="fas fa-brain fa-2x" style="color: #ffb300;"></i>
+                    <h3>Assistant Intelligent</h3>
+                    <p>Questions rapides sur les points clés du syllabus.</p>
+                </div>
+            </div>
+        </main>
+
+        <nav class="nav-bottom">
+            <div class="nav-item active" onclick="app.navigateTo('dashboard')">
+                <i class="fas fa-home"></i>
+                <span>Accueil</span>
+            </div>
+            <div class="nav-item" onclick="app.navigateTo('courses')">
+                <i class="fas fa-book"></i>
+                <span>Cours</span>
+            </div>
+            <div class="nav-item" onclick="app.navigateTo('exam')">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Examen</span>
+            </div>
+            <div class="nav-item" onclick="app.navigateTo('settings')">
+                <i class="fas fa-cog"></i>
+                <span>Profil</span>
+            </div>
+        </nav>
+    </div>
+
+    <script src="src/js/main.js" type="module"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js');
+            });
+        }
+    </script>
+</body>
+</html>
