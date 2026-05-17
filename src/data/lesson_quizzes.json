@@ -1,0 +1,1798 @@
+{
+  "opaj-0-2-0": [
+    {
+      "type": "qcm",
+      "question": "Quelle est la fonction législative ?",
+      "options": [
+        "La fonction d'exécution de les règles",
+        "La fonction d'édiction des règles générales",
+        "La fonction de règlement des litiges"
+      ],
+      "answer": 2,
+      "explanation": "La fonction législative est celle qui édicte les règles générales. C'est comme lorsque vous êtes dans une classe et que votre professeur écrit les règles pour vous."
+    },
+    {
+      "type": "qcm",
+      "question": "Qui détient la fonction exécutive ?",
+      "options": [
+        "Le chef de l'État et les membres du Gouvernement",
+        "Les assemblées représentatives",
+        "Les juridictions"
+      ],
+      "answer": 1,
+      "explanation": "La fonction exécutive est celle qui exécute les règles. C'est comme lorsque vous êtes chargé de faire quelque chose pour votre professeur."
+    },
+    {
+      "type": "qcm",
+      "question": "Qu'est-ce que la théorie de la séparation des pouvoirs ?",
+      "options": [
+        "Une théorie qui dit qu'il faut confondre les trois fonctions",
+        "Une théorie qui dit qu'il faut séparer les trois fonctions",
+        "Une théorie qui dit qu'il faut donner les mêmes pouvoirs à plusieurs personnes"
+      ],
+      "answer": 2,
+      "explanation": "La théorie de la séparation des pouvoirs est celle qui dit qu'il faut séparer les trois fonctions : la législative, l'exécutive et la judiciaire, pour éviter les abus de pouvoir."
+    },
+    {
+      "type": "order",
+      "question": "Dans quel ordre doivent être exercées les trois fonctions ?",
+      "options": [
+        [
+          "législative",
+          "exécutive",
+          "judiciaire"
+        ],
+        [
+          "exécutive",
+          "législative",
+          "judiciaire"
+        ],
+        [
+          "judiciaire",
+          "exécutive",
+          "législative"
+        ]
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Les trois fonctions doivent être exercées dans cet ordre : la législative, ensuite l'exécutive, et enfin la judiciaire."
+    },
+    {
+      "type": "match",
+      "question": "Quel est le régime dans lequel le Gouvernement est politiquement responsable devant le Parlement ?",
+      "options": [
+        "Régime parlementaire dualiste",
+        "Régime parlementaire moniste",
+        "Régime présidentiel"
+      ],
+      "answer": 1,
+      "explanation": "Le régime parlementaire moniste est celui dans lequel le Gouvernement est politiquement responsable devant le Parlement."
+    },
+    {
+      "type": "match",
+      "question": "Quel est le régime dans lequel il y a séparation rigide entre l'exécutif et le législatif ?",
+      "options": [
+        "Régime parlementaire dualiste",
+        "Régime parlementaire moniste",
+        "Régime présidentiel"
+      ],
+      "answer": 2,
+      "explanation": "Le régime présidentiel est celui dans lequel il y a séparation rigide entre l'exécutif et le législatif."
+    }
+  ],
+  "opaj-0-8-0": [
+    {
+      "type": "qcm",
+      "question": "Qu'est-ce que la loi organique ?",
+      "options": [
+        "Une loi qui réglemente les lois déjà existantes",
+        "Une loi qui précise ou complète les dispositions relatives à l'organisation ou au fonctionnement des institutions",
+        "Une loi qui est soumise à des conditions particulières"
+      ],
+      "answer": 1,
+      "explanation": "La loi organique est une loi qui précise ou complète les dispositions relatives à l'organisation ou au fonctionnement des institutions."
+    },
+    {
+      "type": "qcm",
+      "question": "Qui a l'initiative de la loi ?",
+      "options": [
+        "Seuls les parlementaires",
+        "Seuls le Président de la République",
+        "Concurrentement au Président de la République et aux parlementaires"
+      ],
+      "answer": 2,
+      "explanation": "L'initiative de la loi appartient concurremment au Président de la République et aux parlementaires."
+    },
+    {
+      "type": "order",
+      "question": "Dans quel ordre les projets et propositions de loi sont-ils examinés par les commissions de chaque chambre ?",
+      "options": [
+        "Tout d'abord par la commission du Sénat, puis par la commission de l'Assemblée nationale",
+        "Tout d'abord par la commission de l'Assemblée nationale, puis par la commission du Sénat",
+        "En même temps par les commissions de chaque chambre"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Tout projet ou proposition de loi est examiné successivement par les deux chambres du Parlement en vue de l'adoption d'un texte identique. Le projet de loi de finances est soumis en premier à l'Assemblée nationale."
+    },
+    {
+      "type": "match",
+      "question": "Quelles sont les étapes de la procédure d'élaboration de la loi ?",
+      "options": {
+        "left": [
+          "L'Initiative",
+          "L'Examen",
+          "Le Vote",
+          "La Promulgation",
+          "La Publication"
+        ],
+        "right": [
+          "La mise en œuvre de la loi se fait en cinq étapes",
+          "La loi est adoptée par le Président de la République",
+          "La loi est promulguée par le Président de la République",
+          "La loi est publiée dans un document officiel",
+          "La loi est exécutée par les citoyens"
+        ]
+      },
+      "answer": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "explanation": "La mise en œuvre de la loi se fait en cinq étapes : l'Initiative, l'Examen, le Vote, la Promulgation et la Publication."
+    },
+    {
+      "type": "match",
+      "question": "Quels sont les actes qui nécessitent la publication ?",
+      "options": {
+        "left": [
+          "Les lois",
+          "Les décrets",
+          "Les traités ratifiés",
+          "Le code civil"
+        ],
+        "right": [
+          "Tous les actes publics",
+          "Seuls les lois",
+          "Seuls les décrets",
+          "Seuls les traités ratifiés"
+        ]
+      },
+      "answer": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "explanation": "La publication est exigée pour les lois, les décrets et les traités ratifiés."
+    }
+  ],
+  "opaj-1-6-0": [
+    {
+      "type": "qcm",
+      "question": "Quand doivent les états financiers être publiés ?",
+      "options": [
+        "Dans les quatre mois suivant la clôture de l'exercice",
+        "Dans les six mois suivant la clôture de l'exercice",
+        "Lors de la clôture de l'exercice"
+      ],
+      "answer": 1,
+      "explanation": "Les états financiers doivent être publiés dans les six mois suivant la clôture de l'exercice, c'est comme un délai pour rendre compte de la situation financière de l'agence."
+    },
+    {
+      "type": "order",
+      "question": "Dans quelle catégorie d'établissements publics les Etablissements publics hospitaliers (EPH) sont-ils créés ?",
+      "options": [
+        "Etablissements publics nationaux",
+        "Etablissements publics régionaux",
+        "Etablissements publics hospitaliers"
+      ],
+      "answer": [
+        2,
+        0,
+        1
+      ],
+      "explanation": "Il faut les classer par ordre alphabétique, c'est comme organiser des livres sur une étagère !"
+    },
+    {
+      "type": "match",
+      "question": "Quels sont les ressources de l'Etablissement public hospitalier ?",
+      "options": {
+        "left": [
+          "Fonds publics",
+          "Donations",
+          "Recettes provenant des activités"
+        ],
+        "right": [
+          "Fonds privés",
+          "Légats",
+          "Rémunérations des employés"
+        ]
+      },
+      "answer": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ]
+      ],
+      "explanation": "Il faut trouver les ressources qui correspondent, c'est comme trouver des pièces d'un puzzle !"
+    },
+    {
+      "type": "match",
+      "question": "Qui nomme le Directeur Général ou le Directeur de l'agence d'exécution ?",
+      "options": {
+        "left": [
+          "Ministre chargé du Portefeuille de l'Etat",
+          "Ministre assurant la tutelle technique",
+          "Président de la République"
+        ],
+        "right": [
+          "Président du Conseil d'administration",
+          "Directeur général adjoint",
+          "Maire de la commune"
+        ]
+      },
+      "answer": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "explanation": "Il faut trouver les deux personnes qui nomment le Directeur Général ou le Directeur, c'est comme trouver deux pièces qui s'enfilent bien dans un puzzle !"
+    }
+  ],
+  "opaj-2-16-0": [
+    {
+      "type": "qcm",
+      "question": "Qui sont les membres de la Haute Cour de Justice ?",
+      "options": [
+        "Les membres du Gouvernement",
+        "Les députés et les sénateurs",
+        "Le Président de la République et le vice-Président",
+        "Les juges de la Cour suprême"
+      ],
+      "answer": 1,
+      "explanation": "La Haute Cour de Justice est composée de membres élus par l'Assemblée nationale et par le Sénat."
+    },
+    {
+      "type": "qcm",
+      "question": "Qui présidait la Haute Cour de Justice ?",
+      "options": [
+        "Le Premier ministre",
+        "Le Président de la Cour suprême",
+        "Le Président de la République",
+        "Le Président du Sénat"
+      ],
+      "answer": 1,
+      "explanation": "La Haute Cour de Justice est présidée par le Président de la Cour suprême."
+    },
+    {
+      "type": "qcm",
+      "question": "Comment est votée la mise en accusation du Président de la République ?",
+      "options": [
+        "Au scrutin public",
+        "Au scrutin secret",
+        "En assemblée plénière",
+        "Par référendum"
+      ],
+      "answer": 1,
+      "explanation": "La mise en accusation du Président de la République est votée au scrutin secret par le Parlement."
+    },
+    {
+      "type": "qcm",
+      "question": "Quelle est la majorité nécessaire pour mettre en accusation le vice-Président de la République ?",
+      "options": [
+        "La majorité des deux tiers",
+        "La majorité absolue",
+        "La majorité simple",
+        "La majorité qualifiée"
+      ],
+      "answer": 2,
+      "explanation": "La mise en accusation du vice-Président de la République est votée à la majorité absolue par le Parlement."
+    },
+    {
+      "type": "order",
+      "question": "Dans quel ordre sont élus les membres de la Haute Cour de Justice ?",
+      "options": [
+        "Premièrement, les membres du Gouvernement, puis les députés et les sénateurs",
+        "D'abord les députés et les sénateurs, puis les membres du Gouvernement",
+        "D'abord les membres du Gouvernement, ensuite les députés et les sénateurs",
+        "Les députés et les sénateurs sont élus en même temps que les membres du Gouvernement"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "Les membres de la Haute Cour de Justice sont élus en même temps par l'Assemblée nationale et par le Sénat."
+    }
+  ],
+  "french-0-0": [
+    {
+      "type": "qcm",
+      "question": "Le …….. est la couleur des herbes",
+      "options": [
+        "ver",
+        "vers",
+        "vert",
+        "verre"
+      ],
+      "answer": 2,
+      "explanation": "La couleur des herbes est le vert. C'est comme la couleur des feuilles des arbres !"
+    },
+    {
+      "type": "qcm",
+      "question": "J’ai bu un ……… d’eau pure",
+      "options": [
+        "ver",
+        "vers",
+        "vert",
+        "verre"
+      ],
+      "answer": 3,
+      "explanation": "Un verre est une chose que l'on boit. Imagine que tu bois de l'eau dans un verre !"
+    },
+    {
+      "type": "qcm",
+      "question": "Le citron ……… est très acide",
+      "options": [
+        "ver",
+        "vers",
+        "vert",
+        "verre"
+      ],
+      "answer": 0,
+      "explanation": "Un citron est une chose qui est jaune. Et quand on le coupe, il est très acide, donc il est 'ver' !"
+    },
+    {
+      "type": "qcm",
+      "question": "Je me dirige …….. la porte",
+      "options": [
+        "ver",
+        "vers",
+        "vert",
+        "verre"
+      ],
+      "answer": 1,
+      "explanation": "Quand tu veux aller quelque part, tu te diriges vers cette chose. Imagine que tu veux aller vers la porte !"
+    },
+    {
+      "type": "qcm",
+      "question": "Sery ….. dans la …… de l’école pendant la récréation et donne un …… sur le …… du petit yao.",
+      "options": [
+        "cours",
+        "cour",
+        "court",
+        "coup"
+      ],
+      "answer": 0,
+      "explanation": "Un cours est une séance d'apprentissage. Et une cour est un jardin de l'école où les élèves jouent pendant la récréation. Et si Sery donne un coup, il veut dire qu'il frappe quelque chose !"
+    },
+    {
+      "type": "qcm",
+      "question": "Le ministère a mis le ….. sur mon passeport",
+      "options": [
+        "saut",
+        "sceau",
+        "seau",
+        "coup"
+      ],
+      "answer": 1,
+      "explanation": "Un sceau est un petit timbre que l'on met sur des papiers pour les authentifier. Imagine que tu as un passeport avec un sceau dessus !"
+    },
+    {
+      "type": "qcm",
+      "question": "Mon petit frère a cassé mon ….. de bain",
+      "options": [
+        "saut",
+        "sceau",
+        "seau",
+        "coup"
+      ],
+      "answer": 2,
+      "explanation": "Un seau est un conteneur pour l'eau. Imagine que tu as un seau pour te baigner, mais que ton frère l'a cassé !"
+    },
+    {
+      "type": "qcm",
+      "question": "Ma très …….. Mère, bonne fête maman.",
+      "options": [
+        "chair",
+        "cher",
+        "cher(e)"
+      ],
+      "answer": 1,
+      "explanation": "Quand on dit que quelqu'un est cher, on veut dire qu'on l'aime beaucoup. Imagine que tu dis à ta mère : 'Ma très chère Mère, bonne fête maman.'"
+    },
+    {
+      "type": "qcm",
+      "question": "La ……… de ce poisson est délicate",
+      "options": [
+        "chair",
+        "cher",
+        "cher(e)"
+      ],
+      "answer": 0,
+      "explanation": "La chair d'un poisson est la partie qui est comestible. Imagine que tu manges un poisson et que tu dis que sa chair est délicate !"
+    },
+    {
+      "type": "qcm",
+      "question": "Ce bijou est en or, il doit coûter bien …….",
+      "options": [
+        "chair",
+        "cher",
+        "cher(e)"
+      ],
+      "answer": 1,
+      "explanation": "Quand on dit que quelque chose est cher, on veut dire qu'il est très coûteux. Imagine que tu achètes un bijou en or et que tu dis que c'est très cher !"
+    },
+    {
+      "type": "order",
+      "question": "Trouvez les relations entre les mots suivants :",
+      "options": {
+        "left": [
+          "Droit",
+          "Foulard",
+          "Peau",
+          "Briser",
+          "Session"
+        ],
+        "right": [
+          "Gauche",
+          "échappe",
+          "pot",
+          "casser",
+          "cession"
+        ]
+      },
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "Fais attention ! Les mots de gauche ont des antonymes ou des synonymes avec les mots de droite. Par exemple, 'droit' a un antonyme qui est 'gauche'."
+    },
+    {
+      "type": "match",
+      "question": "Reliez chaque mot à son synonyme",
+      "options": {
+        "left": [
+          "Une bicyclette",
+          "dur",
+          "Loger",
+          "un vélo",
+          "Solide"
+        ],
+        "right": [
+          "un vélo",
+          "solide",
+          "habiter",
+          "dur",
+          "habiter"
+        ]
+      },
+      "answer": [
+        0,
+        2,
+        3,
+        0,
+        1
+      ],
+      "explanation": "Fais attention ! Les mots de gauche ont des synonymes avec les mots de droite. Par exemple, 'une bicyclette' est un synonyme de 'un vélo'."
+    }
+  ],
+  "french-1-0": [
+    {
+      "type": "qcm",
+      "question": "Qui seront admis au concours ?",
+      "options": [
+        "Les candidats travailleurs",
+        "Les candidats travaillant",
+        "Les candidats (travaillant,travaillants)"
+      ],
+      "answer": 2,
+      "explanation": "L'expression correcte est 'Les candidats (travaillant,travaillants)' car elle décrit les candidats qui travaillent ou qui sont en train de travailler."
+    },
+    {
+      "type": "qcm",
+      "question": "Qu'est-ce que les candidats seront conviés à faire ?",
+      "options": [
+        "Une conférence",
+        "Une soirée dansant",
+        "Une réunion"
+      ],
+      "answer": 1,
+      "explanation": "La bonne réponse est 'Une soirée dansant' car le texte indique que les candidats seront conviés à une soirée dansant."
+    },
+    {
+      "type": "order",
+      "question": "Réorganisez les phrases pour qu'elles soient correctes",
+      "options": [
+        "Les agents de l’administration sont invités à être plus accueillant.",
+        "Faisans cela ils donneront de l’administration une image méliorative.",
+        "Faisant cela, ils donneront à l'administration une image positive."
+      ],
+      "answer": [
+        2,
+        1,
+        0
+      ],
+      "explanation": "La bonne réponse est [2, 1, 0] car la phrase initiale doit être suivie de la phrase qui explique les résultats de cette action."
+    },
+    {
+      "type": "match",
+      "question": "Quelle est la forme en –ant du verbe (désoler) ?",
+      "options": [
+        "Je suis désoler",
+        "Je me désole",
+        "Je suis désolé"
+      ],
+      "answer": 2,
+      "explanation": "La bonne réponse est 'Je me désole' car la forme en –ant du verbe (désoler) est la forme conjuguée au subjonctif du verbe."
+    },
+    {
+      "type": "match",
+      "question": "Quelle est la forme en –ant du verbe (interviewer) ?",
+      "options": [
+        "Je l'ai interviewé",
+        "Je l'interviewe",
+        "Je l'interviewerai"
+      ],
+      "answer": 1,
+      "explanation": "La bonne réponse est 'Je l'interviewe' car la forme en –ant du verbe (interviewer) est la forme conjuguée au présent du verbe."
+    },
+    {
+      "type": "match",
+      "question": "Quelle est la forme en –ant du verbe (boire) ?",
+      "options": [
+        "Je bois",
+        "Je bois des cafés",
+        "Je bois du café"
+      ],
+      "answer": 0,
+      "explanation": "La bonne réponse est 'Je bois' car la forme en –ant du verbe (boire) est la forme conjuguée au présent du verbe."
+    },
+    {
+      "type": "match",
+      "question": "Quelle est la forme en –ant du verbe (commencer) ?",
+      "options": [
+        "Je commence",
+        "Je commence à trouver",
+        "Je commence à trouver le temps long"
+      ],
+      "answer": 0,
+      "explanation": "La bonne réponse est 'Je commence' car la forme en –ant du verbe (commencer) est la forme conjuguée au présent du verbe."
+    },
+    {
+      "type": "match",
+      "question": "Quelle est la forme en –ant du verbe (danser) ?",
+      "options": [
+        "Je danse",
+        "Je danse et je chante",
+        "Je danse et je chante sur scène"
+      ],
+      "answer": 0,
+      "explanation": "La bonne réponse est 'Je danse' car la forme en –ant du verbe (danser) est la forme conjuguée au présent du verbe."
+    },
+    {
+      "type": "match",
+      "question": "Quelle est la forme en –ant du verbe (connaître) ?",
+      "options": [
+        "Je connais",
+        "Je connais le japonais",
+        "Je connais le japonais et j'ai été engagé"
+      ],
+      "answer": 1,
+      "explanation": "La bonne réponse est 'Je connais' car la forme en –ant du verbe (connaître) est la forme conjuguée au présent du verbe."
+    },
+    {
+      "type": "match",
+      "question": "Quelle est la forme en –ant du verbe (allumer) ?",
+      "options": [
+        "Je m'allume",
+        "Je m'allume la radio",
+        "Je m'allume la radio et j'apprends des nouvelles"
+      ],
+      "answer": 1,
+      "explanation": "La bonne réponse est 'Je m'allume' car la forme en –ant du verbe (allumer) est la forme conjuguée au subjonctif du verbe."
+    }
+  ],
+  "french-1-1": [
+    {
+      "type": "qcm",
+      "question": "Quel est le sujet de la phrase « L’employé avait l’air mécontent » ?",
+      "options": [
+        "employé",
+        "air",
+        "mécontent",
+        "lui"
+      ],
+      "answer": 0,
+      "explanation": "Le sujet de la phrase est l'élément qui fait l'action. Dans cette phrase, c'est l'employé qui fait l'action d'avoir l'air mécontent."
+    },
+    {
+      "type": "qcm",
+      "question": "Quel est le verbe de la phrase « Le coureur semblait tendu » ?",
+      "options": [
+        "semblait",
+        "tendu",
+        "coureur",
+        "air"
+      ],
+      "answer": 0,
+      "explanation": "Le verbe est l'action qui se passe. Dans cette phrase, le verbe est « semblait » qui signifie avoir l'air de quelque chose."
+    },
+    {
+      "type": "qcm",
+      "question": "Quel est le complément d'objet direct de la phrase « La classe a élu Laurent délégué (Glawdys) » ?",
+      "options": [
+        "Glawdys",
+        "Laurent",
+        "délégué",
+        "classe"
+      ],
+      "answer": 0,
+      "explanation": "Le complément d'objet direct est l'élément qui reçoit l'action. Dans cette phrase, c'est Glawdys qui reçoit l'action d'être élu délégué."
+    },
+    {
+      "type": "qcm",
+      "question": "Quel est le verbe de la phrase « Le jury déclara son travail insuffisant (ses recherches) » ?",
+      "options": [
+        "déclara",
+        "travail",
+        "son",
+        "jury"
+      ],
+      "answer": 0,
+      "explanation": "Le verbe est l'action qui se passe. Dans cette phrase, le verbe est « déclara » qui signifie déclarer quelque chose."
+    },
+    {
+      "type": "qcm",
+      "question": "Quel est le complément d'objet direct de la phrase « Nous avons trouvé tous les comédiens excellents (les comédiennes) » ?",
+      "options": [
+        "comédiens",
+        "comédiennes",
+        "tous",
+        "excellents"
+      ],
+      "answer": 1,
+      "explanation": "Le complément d'objet direct est l'élément qui reçoit l'action. Dans cette phrase, c'est les comédiennes qui reçoivent l'action d'être trouvées excellentes."
+    },
+    {
+      "type": "order",
+      "question": "Mettons les sujets des verbes au pluriel et faisons les accords qui s'imposent.",
+      "options": {
+        "left": [
+          "L'employé",
+          "Le coureur",
+          "Sa fille",
+          "Il",
+          "Ce manuscrit",
+          "Son dernier roman",
+          "Il",
+          "Il"
+        ],
+        "right": [
+          "employés",
+          "coureurs",
+          "fille",
+          "ils",
+          "manuscrits",
+          "romans",
+          "ils",
+          "ils"
+        ]
+      },
+      "answer": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "explanation": "Les sujets des verbes doivent être au pluriel si les verbes sont également au pluriel. Les pronoms personnels doivent être au pluriel si les sujets sont également au pluriel."
+    },
+    {
+      "type": "match",
+      "question": "Remplacez les compléments d'objet direct par le groupe nominal entre parenthèses.",
+      "options": {
+        "left": [
+          "La classe a élu Laurent délégué (Glawdys).",
+          "Le jury déclara son travail insuffisant (ses recherches).",
+          "Nous avons trouvé tous les comédiens excellents (les comédiennes).",
+          "Le président a rendu public l'accord passé avec les Etats-Unis (les conventions).",
+          "Le médecin l'a cru plus malade qu'il n'était (les).",
+          "Les rafales de vent ont rendu l'océan dangereux (la mer).",
+          "Visiblement, il prenait Alain pour un idiot (Adjoua).",
+          "Je le croyais bien élevé (la)."
+        ],
+        "right": [
+          "La classe a élu Glawdys délégué.",
+          "Le jury a déclaré ses recherches insuffisantes.",
+          "Nous avons trouvé les comédiennes excellentes.",
+          "Le président a rendu publics les conventions.",
+          "Le médecin a cru les plus malades.",
+          "Les rafales de vent ont rendu la mer dangereuse.",
+          "Il a pris Adjoua pour un idiot.",
+          "Je l'ai cru bien élevé."
+        ]
+      },
+      "answer": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "explanation": "Les compléments d'objet direct doivent être remplacés par les groupes nominaux entre parenthèses. Les verbes doivent être au pluriel si les compléments d'objet direct sont également au pluriel."
+    }
+  ],
+  "french-1-2": [
+    {
+      "type": "qcm",
+      "question": "Accordez le participe passé : Ces deux ouvriers aux vêtements tâché de farine sont employé chez le boulanger.",
+      "options": [
+        "Ces deux ouvriers aux vêtements tâchés de farine sont employés chez le boulanger.",
+        "Ces deux ouvriers aux vêtements tachés de farine sont employé chez le boulanger.",
+        "Ces deux ouvriers aux vêtements tachés de farine sont employés chez le boulanger."
+      ],
+      "answer": 0,
+      "explanation": "Le participe passé se conjugue en genre et en nombre avec le complément d'objet direct si ce complément est placé avant le verbe."
+    },
+    {
+      "type": "qcm",
+      "question": "Accordez le participe passé : Cette nuit, ils ont travaillé pendant que nous avons dormi : ils ont pétri la pâte et enfourné les pains.",
+      "options": [
+        "Cette nuit, ils ont travaillé pendant que nous avons dormi : ils ont pétrit la pâte et enfourné les pains.",
+        "Cette nuit, ils ont travaillé pendant que nous avons dormi : ils ont pétris la pâte et enfourné les pains.",
+        "Cette nuit, ils ont travaillé pendant que nous avons dormi : ils ont pétri la pâte et enfourné les pains."
+      ],
+      "answer": 2,
+      "explanation": "Le participe passé se conjugue en genre et en nombre avec le complément d'objet direct si ce complément est placé avant le verbe."
+    },
+    {
+      "type": "qcm",
+      "question": "Accordez le participe passé : Les cultivateurs que vous avez regardés ont posé leurs houes ; le travail a cessé.",
+      "options": [
+        "Les cultivateurs que vous avez regardés ont posé leurs houes ; le travail a cesse.",
+        "Les cultivateurs que vous avez regardés ont posé leurs houes ; le travail a cessés.",
+        "Les cultivateurs que vous avez regardés ont posé leurs houes ; le travail a cesse."
+      ],
+      "answer": 1,
+      "explanation": "Le participe passé reste invariable si le complément d'objet direct est placé après le verbe."
+    },
+    {
+      "type": "qcm",
+      "question": "Accordez le participe passé : Les graines de pourghère sont concasser, sécher et tremper pendant trois jours.",
+      "options": [
+        "Les graines de pourghère sont concassées, sèches et trempées pendant trois jours.",
+        "Les graines de pourghère sont concassés, sèches et trempées pendant trois jours.",
+        "Les graines de pourghère sont concassé, sèche et trempée pendant trois jours."
+      ],
+      "answer": 1,
+      "explanation": "Le participe passé se conjugue en genre et en nombre avec le complément d'objet direct si ce complément est placé avant le verbe."
+    },
+    {
+      "type": "order",
+      "question": "Mettez les verbes en italique au participe passé et faites-les accorder suivant le cas : Un architecte a *tracer* le plan de la maison que vous habitez ; un carrier a *éventrer* la terre pour en arracher les mouillons.",
+      "options": {
+        "left": [
+          "Un architecte a *tracer* le plan de la maison que vous habitez ; un carrier a *éventrés* la terre pour en arracher les mouillons.",
+          "Un architecte a *tracé* le plan de la maison que vous habitez ; un carrier a *éventrés* la terre pour en arracher les mouillons.",
+          "Un architecte a *tracé* le plan de la maison que vous habitez ; un carrier a *éventré* la terre pour en arracher les mouillons."
+        ],
+        "right": [
+          "Un architecte a *tracé* le plan de la maison que vous habitez ; un carrier a *éventrés* la terre pour en arracher les mouillons.",
+          "Un architecte a *tracé* le plan de la maison que vous habitez ; un carrier a *éventré* la terre pour en arracher les mouillons.",
+          "Un architecte a *tracé* le plan de la maison que vous habitez ; un carrier a *éventrés* la terre pour en arracher les mouillons."
+        ]
+      },
+      "answer": [
+        [
+          0,
+          2
+        ]
+      ],
+      "explanation": "Le participe passé se conjugue en genre et en nombre avec le complément d'objet direct si ce complément est placé avant le verbe."
+    }
+  ],
+  "french-1-3": [
+    {
+      "type": "qcm",
+      "question": "Accordez correctement les cas de participes passés du verbe 'promener' dans la phrase : Nous sommes (promener) dans les champs moissonnés.",
+      "options": [
+        "promenés",
+        "promenons",
+        "promenons",
+        "promenés"
+      ],
+      "answer": 0,
+      "explanation": "Le verbe 'promener' est un verbe régulier du premier groupe, il se conjugue comme 'finir'. Nous sommes donc 'promenés'."
+    },
+    {
+      "type": "qcm",
+      "question": "Accordez correctement les cas de participes passés du verbe 'fournir' dans la phrase : Les efforts que nous avons (fournir) sont restés stériles.",
+      "options": [
+        "fournis",
+        "fournissons",
+        "fournis",
+        "fournissons"
+      ],
+      "answer": 0,
+      "explanation": "Le verbe 'fournir' est un verbe régulier du premier groupe, il se conjugue comme 'finir'. Nous avons donc 'fournis'."
+    },
+    {
+      "type": "qcm",
+      "question": "Accordez correctement les cas de participes passés du verbe 'trouver' dans la phrase : Ces légumes, je les ai (trouver) très frais.",
+      "options": [
+        "trouvés",
+        "trouves",
+        "trouvai",
+        "trouvés"
+      ],
+      "answer": 0,
+      "explanation": "Le verbe 'trouver' est un verbe irrégulier, il se conjugue comme suit : je trouve, tu trouves, il trouve, nous trouvons, vous trouvez, ils trouvent. Pour le passé, on utilise donc 'trouvés'."
+    },
+    {
+      "type": "qcm",
+      "question": "Accordez correctement les cas de participes passés du verbe 'grossir' dans la phrase : Les pluies avaient (grossir) la rivière.",
+      "options": [
+        "grossies",
+        "grossis",
+        "grossie",
+        "grossies"
+      ],
+      "answer": 2,
+      "explanation": "Le verbe 'grossir' est un verbe irrégulier, il se conjugue comme suit : je grose, tu grossis, il grossit, nous grossissons, vous grossissez, ils grossissent. Pour le passé, on utilise donc 'grossie'."
+    },
+    {
+      "type": "qcm",
+      "question": "Accordez correctement les cas de participes passés du verbe 'applaudir' dans la phrase : Emerveillés par la féerie de Noël, ils ont tous (applaudir).",
+      "options": [
+        "applaudis",
+        "applaudissons",
+        "applaudir",
+        "applaudis"
+      ],
+      "answer": 2,
+      "explanation": "Le verbe 'applaudir' est un verbe irrégulier, il se conjugue comme suit : je me sers, tu te sers, il se sert, nous nous servons, vous vous servez, ils se servent. Pour le passé, on utilise donc 'applaudir'."
+    },
+    {
+      "type": "qcm",
+      "question": "Accordez correctement les cas de participes passés du verbe 'remercier' dans la phrase : Les voisins nous ont aidés, nous les avons (remercier).",
+      "options": [
+        "remerciés",
+        "remercions",
+        "remercie",
+        "remerciés"
+      ],
+      "answer": 0,
+      "explanation": "Le verbe 'remercier' est un verbe régulier du premier groupe, il se conjugue comme 'finir'. Nous avons donc 'remerciés'."
+    },
+    {
+      "type": "qcm",
+      "question": "Accordez correctement les cas de participes passés du verbe 'entendre' dans la phrase : La chorale que le roi a (entendre) était presque parfaite.",
+      "options": [
+        "entendu",
+        "entendons",
+        "entend",
+        "entendu"
+      ],
+      "answer": 0,
+      "explanation": "Le verbe 'entendre' est un verbe régulier du premier groupe, il se conjugue comme 'finir'. Le roi a donc 'entendu'."
+    },
+    {
+      "type": "qcm",
+      "question": "Accordez correctement les cas de participes passés du verbe 'pouvoir' dans la phrase : Nous avons chanté tout le temps que nous avons (pouvoir).",
+      "options": [
+        "pouvé",
+        "pouvons",
+        "pouva",
+        "pouvé"
+      ],
+      "answer": 0,
+      "explanation": "Le verbe 'pouvoir' est un verbe irrégulier, il se conjugue comme suit : je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent. Pour le passé, on utilise donc 'pouvé'."
+    },
+    {
+      "type": "qcm",
+      "question": "Accordez correctement les cas de participes passés du verbe 'appeler' dans la phrase : Nos camarades nous ont (appeler), nous leur avons répondu.",
+      "options": [
+        "appelés",
+        "appelons",
+        "appelle",
+        "appelés"
+      ],
+      "answer": 0,
+      "explanation": "Le verbe 'appeler' est un verbe régulier du premier groupe, il se conjugue comme 'finir'. Nos camarades nous ont donc 'appelés'."
+    },
+    {
+      "type": "qcm",
+      "question": "Accordez correctement les cas de participes passés du verbe 'retourner' dans la phrase : Le fermier a (retourner) ses champs.",
+      "options": [
+        "retourné",
+        "retournons",
+        "retourné",
+        "retournons"
+      ],
+      "answer": 0,
+      "explanation": "Le verbe 'retourner' est un verbe régulier du premier groupe, il se conjugue comme 'finir'. Le fermier a donc 'retourné'."
+    }
+  ],
+  "french-2-0": [
+    {
+      "type": "qcm",
+      "question": "Sont les verbes suivants transitifs ou intransitifs ?",
+      "options": [
+        "porter est un verbe transitif",
+        "être est un verbe intransitif",
+        "faire est un verbe transitif",
+        "faiblir est un verbe intransitif",
+        "affaiblir est un verbe transitif",
+        "ôter est un verbe transitif",
+        "chanter est un verbe intransitif",
+        "devoir est un verbe intransitif",
+        "pousser est un verbe transitif",
+        "falloir est un verbe intransitif"
+      ],
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "explanation": "Un verbe transitif est un verbe qui prend un complément d'objet direct, c'est-à-dire un mot qui reçoit l'action du verbe. Un verbe intransitif est un verbe qui ne prend aucun complément d'objet direct."
+    },
+    {
+      "type": "order",
+      "question": "Dites si les groupes de mots soulignés sont des compléments d’objet du verbe ou des compléments circonstanciels.",
+      "options": [
+        "L’oisillon pépie **dans son nid**",
+        "Les voisins se sont fait **construire une maison**",
+        "La Comtesse de Ségur a écrit **de nombreux livres parlant d’enfants**",
+        "Les lilas poussent **à la belle saison**",
+        "La jeune femme pousse **le landau dans le parc**"
+      ],
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "explanation": "Un complément d'objet direct est un mot ou un groupe de mots qui reçoit l'action du verbe. Un complément circonstanciel est un mot ou un groupe de mots qui indique le temps, le lieu, la manière, etc. de l'action du verbe. Dans les phrases données, les groupes de mots soulignés sont des compléments d'objet directs (les nids, les maisons, les livres, les lilas, le landau) ou des compléments circonstanciels (dans son nid, à la belle saison, dans le parc)."
+    },
+    {
+      "type": "match",
+      "question": "Reliez les phrases avec leurs réponses correctes.",
+      "options": {
+        "left": [
+          "L’oisillon pépie dans son nid.",
+          "Les voisins se sont fait construire une maison.",
+          "La Comtesse de Ségur a écrit de nombreux livres parlant d’enfants.",
+          "Les lilas poussent à la belle saison.",
+          "La jeune femme pousse le landau dans le parc."
+        ],
+        "right": [
+          "Ceci est un complément d'objet direct.",
+          "Ceci est un complément circonstanciel.",
+          "Ceci est un complément d'objet direct.",
+          "Ceci est un complément circonstanciel.",
+          "Ceci est un complément d'objet direct."
+        ]
+      },
+      "answer": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "explanation": "Un complément d'objet direct est un mot ou un groupe de mots qui reçoit l'action du verbe. Un complément circonstanciel est un mot ou un groupe de mots qui indique le temps, le lieu, la manière, etc. de l'action du verbe."
+    }
+  ],
+  "french-2-1": [
+    {
+      "type": "qcm",
+      "question": "Quelle est la forme verbale du premier exemple?",
+      "options": [
+        "Sujet + Est + Verbe",
+        "Sujet + A + Verbe",
+        "Sujet + Verbe",
+        "Sujet + A + Verbe + Parti Présent"
+      ],
+      "answer": 3,
+      "explanation": "Un verbe conjugué est une forme du verbe qui change selon les personnes et les temps. Ici, nous avons juste le verbe 'arrivés' qui est conjugué. C'est une forme verbale."
+    },
+    {
+      "type": "qcm",
+      "question": "Quelle est la forme verbale du deuxième exemple?",
+      "options": [
+        "Sujet + A + Verbe",
+        "Sujet + Verbe",
+        "Sujet + A + Verbe + Parti Passé",
+        "Sujet + Est + Verbe"
+      ],
+      "answer": 1,
+      "explanation": "Un verbe conjugué est une forme du verbe qui change selon les personnes et les temps. Ici, nous avons le verbe 'couru' qui est conjugué avec le sujet 'j'ai'. C'est une forme verbale."
+    },
+    {
+      "type": "qcm",
+      "question": "Quelle est la forme verbale du troisième exemple?",
+      "options": [
+        "Sujet + A + Verbe",
+        "Sujet + Verbe",
+        "Sujet + A + Verbe + Parti Passé",
+        "Sujet + A + Verbe + Parti Présent"
+      ],
+      "answer": 3,
+      "explanation": "Un verbe conjugué est une forme du verbe qui change selon les personnes et les temps. Ici, nous avons le verbe 'été couru' qui est conjugué avec le sujet 'cette distance'. C'est une forme verbale."
+    },
+    {
+      "type": "qcm",
+      "question": "Quelle est la forme verbale du quatrième exemple?",
+      "options": [
+        "Sujet + A + Verbe",
+        "Sujet + Verbe",
+        "Sujet + A + Verbe + Parti Passé",
+        "Sujet + Est + Verbe"
+      ],
+      "answer": 3,
+      "explanation": "Un verbe conjugué est une forme du verbe qui change selon les personnes et les temps. Ici, nous avons le verbe 'était monté' qui est conjugué avec le sujet 'il'. C'est une forme verbale."
+    },
+    {
+      "type": "qcm",
+      "question": "Quelle est la forme verbale du cinquième exemple?",
+      "options": [
+        "Sujet + A + Verbe",
+        "Sujet + Verbe",
+        "Sujet + A + Verbe + Parti Passé",
+        "Sujet + A + Verbe + Parti Présent"
+      ],
+      "answer": 4,
+      "explanation": "Un verbe conjugué est une forme du verbe qui change selon les personnes et les temps. Ici, nous avons le verbe 'sont sorties' qui est conjugué avec le sujet 'les poubelles'. C'est une forme verbale."
+    },
+    {
+      "type": "qcm",
+      "question": "Quelle est la forme verbale du sixième exemple?",
+      "options": [
+        "Sujet + A + Verbe",
+        "Sujet + Verbe",
+        "Sujet + A + Verbe + Parti Passé",
+        "Sujet + A + Verbe + Parti Présent"
+      ],
+      "answer": 1,
+      "explanation": "Un verbe conjugué est une forme du verbe qui change selon les personnes et les temps. Ici, nous avons le verbe 'sorti' qui est conjugué avec le sujet 'j'ai'. C'est une forme verbale."
+    },
+    {
+      "type": "qcm",
+      "question": "Quelle est la forme verbale du septième exemple?",
+      "options": [
+        "Sujet + A + Verbe",
+        "Sujet + Verbe",
+        "Sujet + A + Verbe + Parti Passé",
+        "Sujet + Est + Verbe"
+      ],
+      "answer": 4,
+      "explanation": "Un verbe conjugué est une forme du verbe qui change selon les personnes et les temps. Ici, nous avons le verbe 'étaient surpris' qui est conjugué avec le sujet 'ils'. C'est une forme verbale."
+    },
+    {
+      "type": "order",
+      "question": "Quelle est l'ordre des verbes conjugués suivants ?",
+      "options": {
+        "left": [
+          "Nous sommes arrivés",
+          "J'ai couru",
+          "Cette distance a été courue",
+          "Il était déjà monté"
+        ],
+        "right": [
+          "à l'heure",
+          "le marathon",
+          "en moins d'une heure",
+          "se coucher"
+        ]
+      },
+      "answer": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "explanation": "L'ordre des verbes conjugués est important pour comprendre leur signification. Ici, nous avons les verbes conjugués suivants : nous sommes arrivés, j'ai couru, cette distance a été courue et il était déjà monté. Nous devons les ordonner correctement pour comprendre leur signification."
+    },
+    {
+      "type": "match",
+      "question": "Quelle est la voix des verbes conjugués suivants ?",
+      "options": {
+        "left": [
+          "Nous sommes arrivés",
+          "J'ai couru",
+          "Cette distance a été courue",
+          "Il était déjà monté"
+        ],
+        "right": [
+          "Active",
+          "Passive"
+        ]
+      },
+      "answer": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "explanation": "La voix des verbes conjugués est importante pour comprendre leur signification. Ici, nous avons les verbes conjugués suivants : nous sommes arrivés, j'ai couru, cette distance a été courue et il était déjà monté. Nous devons les classer selon leur voix, active ou passive."
+    }
+  ],
+  "french-2-2": [
+    {
+      "type": "qcm",
+      "question": "Conjuguez le verbe obéir au passé composé pour je.",
+      "options": [
+        "Je ai obéi",
+        "J'obéis",
+        "Je suis obéi",
+        "J'ai obéi"
+      ],
+      "answer": 3,
+      "explanation": "Le verbe obéir au passé composé se conjugue comme ça : je suis obéi, tu es obéi, il est obéi, etc. C'est comme si tu disais : 'je suis allé(e)' pour dire 'je suis venu(e)'"
+    },
+    {
+      "type": "qcm",
+      "question": "Conjuguez le verbe obéir au passé composé pour tu.",
+      "options": [
+        "Tu ai obéi",
+        "Tu obéis",
+        "Tu suis obéi",
+        "Tu as obéi"
+      ],
+      "answer": 3,
+      "explanation": "Même principe que pour 'je' ! Le verbe obéir au passé composé se conjugue comme ça : tu as obéi, il a obéi, etc."
+    },
+    {
+      "type": "qcm",
+      "question": "Conjuguez le verbe obéir au passé composé pour il/elle/on.",
+      "options": [
+        "Il/elle/on ai obéi",
+        "Il/elle/on obéis",
+        "Il/elle/on a obéi",
+        "Il/elle/on est obéi"
+      ],
+      "answer": 3,
+      "explanation": "Encore une fois, le verbe obéir au passé composé se conjugue comme ça : il a obéi, elle a obéi, on a obéi, etc."
+    },
+    {
+      "type": "order",
+      "question": "Place les verbes dans l'ordre correct pour leur conjugaison au passé composé avec avoir.",
+      "options": [
+        "Prendre",
+        "Aller",
+        "Dire",
+        "Finir",
+        "Arriver",
+        "Pouvoir"
+      ],
+      "answer": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "explanation": "Pour conjuguer au passé composé avec avoir, on regarde si le verbe se termine par -er, -ir ou -re. Les verbes en -er comme 'prendre' ou 'finir' se conjuguent avec avoir, les verbes en -ir comme 'aller' ou 'dire' se conjuguent avec avoir, et les verbes en -re comme 'arriver' ou 'pouvoir' se conjuguent aussi avec avoir."
+    },
+    {
+      "type": "order",
+      "question": "Place les verbes dans l'ordre correct pour leur conjugaison au passé composé avec être.",
+      "options": [
+        "Aller",
+        "Dire",
+        "Finir",
+        "Arriver",
+        "Pouvoir",
+        "Prendre"
+      ],
+      "answer": [
+        1,
+        2,
+        5,
+        4,
+        0,
+        3
+      ],
+      "explanation": "Pour conjuguer au passé composé avec être, on regarde si le verbe est de type intransitif (c'est-à-dire qu'il ne prend pas de direct objet). Les verbes 'aller', 'dire', 'arriver' et 'être' sont de type intransitif et se conjuguent avec être, les verbes 'prendre' et 'finir' sont de type transitif et se conjuguent avec avoir, et 'pouvoir' est un peu spécial car il peut se conjuguer avec avoir ou avec être selon le contexte."
+    },
+    {
+      "type": "match",
+      "question": "Matche les verbes avec leur conjugaison au passé composé.",
+      "options": {
+        "left": [
+          "Prendre",
+          "Aller",
+          "Dire",
+          "Arriver",
+          "Pouvoir",
+          "Finir"
+        ],
+        "right": [
+          "J'ai pris",
+          "Je suis allé(e)",
+          "J'ai dit",
+          "Je suis arrivé(e)",
+          "J'ai pu",
+          "J'ai fini"
+        ]
+      },
+      "answer": [
+        [
+          5,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "explanation": "Pour conjuguer au passé composé, on regarde si le verbe se termine par -er, -ir ou -re. Si c'est un verbe en -er, on conjugue avec avoir. Si c'est un verbe en -ir ou -re, on conjugue avec être."
+    }
+  ],
+  "french-0-3": [
+    {
+      "type": "qcm",
+      "question": "Exercice 1 : Justifiez l'orthographe des mots composés suivants :",
+      "options": [
+        "Des laissez-passer",
+        "une demi-bouteille de vin",
+        "Des gardiens-chefs",
+        "des abat-jour",
+        "des tête-à-tête",
+        "des rouges-gorges",
+        "des tire-bouchons",
+        "des signes avant-coureurs",
+        "des boutons-d'or",
+        "nu-tête"
+      ],
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        0
+      ],
+      "explanation": "Les mots composés doivent commencer par un article ('un', 'une', 'des') suivi du mot principal. Si le mot principal commence par une majuscule (nom propre), il ne faut pas mettre d'article."
+    },
+    {
+      "type": "qcm",
+      "question": "Exercice 2 : Écrivez les noms composés suivants au pluriel :",
+      "options": [
+        "un porte-monnaie - des porte-monnaies",
+        "un sous-vêtement - des sous-vêtements",
+        "un wagon-lit - des wagon-lits",
+        "un faux pli - des faux plis",
+        "un pousse-pousse - des pousse-pousse",
+        "une eau-de-vie - des eau-de-vie",
+        "une chemise de nuit - des chemises de nuit",
+        "un avant-poste - des avant-postes",
+        "un porte-bonheur - des porte-bonheurs",
+        "un cordon-bleu - des cordon-bleu"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "explanation": "Pour écrire les noms composés au pluriel, on ajoute -s au mot principal, même si le nom principal se termine déjà par -s."
+    },
+    {
+      "type": "order",
+      "question": "Exercice 3 : Écrivez les noms composés suivants au pluriel :",
+      "options": [
+        "un oiseau-mouche",
+        "un avant-poste",
+        "un sous-sol",
+        "un rond-point",
+        "un pince-sans-rire",
+        "un cache-nez",
+        "un gagne-pain",
+        "une arrière-pensée",
+        "un aide-comptable",
+        "une eau-de-vie",
+        "un couvre-pied",
+        "une demi-finale",
+        "un cerf-volant",
+        "un Anglo-Saxon",
+        "un va-et-vient"
+      ],
+      "answer": [
+        [
+          0,
+          2,
+          1,
+          4,
+          3,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "explanation": "Pour écrire les noms composés au pluriel, on ajoute -s au mot principal, même si le nom principal se termine déjà par -s."
+    },
+    {
+      "type": "match",
+      "question": "Exercice 3 : Reliez les noms composés avec leurs formes au pluriel :",
+      "options": {
+        "left": [
+          "un oiseau-mouche",
+          "un avant-poste",
+          "un sous-sol",
+          "un rond-point",
+          "un pince-sans-rire",
+          "un cache-nez",
+          "un gagne-pain",
+          "une arrière-pensée",
+          "un aide-comptable",
+          "une eau-de-vie",
+          "un couvre-pied",
+          "une demi-finale",
+          "un cerf-volant",
+          "un Anglo-Saxon",
+          "un va-et-vient"
+        ],
+        "right": [
+          "des oiseaux-mouches",
+          "des avant-postes",
+          "des sous-sols",
+          "des rond-points",
+          "des pince-sans-rire",
+          "des cache-nez",
+          "des gagne-pain",
+          "des arrière-pensée",
+          "des aide-comptable",
+          "des eau-de-vie",
+          "des couvre-pied",
+          "des demi-finale",
+          "des cerf-volant",
+          "des Anglo-Saxon",
+          "des va-et-vient"
+        ]
+      },
+      "answer": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      ],
+      "explanation": "Pour écrire les noms composés au pluriel, on ajoute -s au mot principal, même si le nom principal se termine déjà par -s."
+    }
+  ],
+  "french-0-4": [
+    {
+      "type": "qcm",
+      "question": "Quels adjectifs de couleur conviennent à la description suivante ?",
+      "options": [
+        "Cette femme porte une robe et des chaussures",
+        "Toutes les maisons de ce quartier sont",
+        "J'ai placé deux valises dans le coffre",
+        "Mes cheveux sont",
+        "Les maçons portent des paires de gants",
+        "Ma cousine s'habille toujours avec des vêtements",
+        "Ce mannequin a de magnifiques yeux",
+        "Mettez les assiettes sur la table",
+        "Je cherche une adresse dans les pages de l'annuaire",
+        "Les couleurs de la France sont"
+      ],
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "explanation": "Un adjectif de couleur décrit la couleur d'un objet. Par exemple, si un vêtement est rouge, on dira qu'il est rouge."
+    },
+    {
+      "type": "qcm",
+      "question": "Quels adjectifs de couleur conviennent à la description suivante ?",
+      "options": [
+        "Les vêtements sont très toniques",
+        "Pour décorer ce panneau, vous ne devez utiliser que les couleurs",
+        "Des tissus sont tendus sur les murs",
+        "Ils exploraient les profondeurs de la grotte sous-marine",
+        "Plutôt que ces fauteuils, je préférerais des sièges",
+        "La couverture du livre est ornée de motifs et ",
+        "Ses yeux sont troublants"
+      ],
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "explanation": "Un adjectif de couleur décrit la couleur d'un objet. Par exemple, si un vêtement est rouge, on dira qu'il est rouge."
+    },
+    {
+      "type": "qcm",
+      "question": "Quel est le bon adjectif de couleur à utiliser dans la phrase suivante ?",
+      "options": [
+        "De ces vases oranges, je préfère celui-ci",
+        "Mets ce manteau, au moins il cachera ces vêtements verts et rouges",
+        "La mésange bleue a construit son nid dans la souche de mon olivier",
+        "Dans les cinémas les tentures sont souvent rouges",
+        "La minuscule grenouille verte s'est cachée sous les fougères du jardin",
+        "La maison safran vient de trouver acquéreur",
+        "La Méditerranée s'enrichit de tonalités bleues turquoises",
+        "Saviez-vous que les freesias crèmes et blanchâtres sont plus parfumés que ceux qui sont plus colorés ?",
+        "Des touches dégradées bleus verts donnent de la profondeur à ce tableau"
+      ],
+      "answer": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "explanation": "Un adjectif de couleur décrit la couleur d'un objet. Par exemple, si un vêtement est rouge, on dira qu'il est rouge."
+    }
+  ],
+  "french-0-5": [
+    {
+      "type": "qcm",
+      "question": "Ecrivez l'adverbe correct issu de l'adjectif qualificatif entre parenthèses dans le texte : Marie-Beluxia porte (excellent) sa toge.",
+      "options": [
+        "excellente",
+        "excellamment",
+        "excellenter",
+        "excellent"
+      ],
+      "answer": 3,
+      "explanation": "L'adverbe qui signifie 'de manière excellente' est fait en ajoutant -ment à l'adjectif 'excellent'."
+    },
+    {
+      "type": "qcm",
+      "question": "Ecrivez l'adverbe correct issu de l'adjectif qualificatif entre parenthèses dans le texte : Les enfants jouent (imprudents) sur la voie publique.",
+      "options": [
+        "imprudemment",
+        "imprudent",
+        "imprudente",
+        "imprudence"
+      ],
+      "answer": 0,
+      "explanation": "L'adverbe qui signifie 'de manière imprudente' est fait en ajoutant -ment à l'adjectif 'imprudent'."
+    },
+    {
+      "type": "qcm",
+      "question": "Ecrivez l'adverbe correct issu de l'adjectif qualificatif entre parenthèses dans le texte : L'eau coule (abondant) dans cette région du pays.",
+      "options": [
+        "abondamment",
+        "abondant",
+        "abondance",
+        "abondantes"
+      ],
+      "answer": 0,
+      "explanation": "L'adverbe qui signifie 'de manière abondante' est fait en ajoutant -ment à l'adjectif 'abondant'."
+    },
+    {
+      "type": "qcm",
+      "question": "Corrigez la faute dans le texte : Le curé a invité ses fidèles à s’habiller déçament.",
+      "options": [
+        "déçant",
+        "déçante",
+        "déçantement",
+        "déçanté"
+      ],
+      "answer": 0,
+      "explanation": "L'adverbe qui signifie 'de manière déçante' est fait en ajoutant -ment à l'adjectif 'déçant'."
+    },
+    {
+      "type": "qcm",
+      "question": "Corrigez la faute dans le texte : Les chrétiens ont étonamant applaudi le message du clerc.",
+      "options": [
+        "étonnamment",
+        "étonnant",
+        "étonnante",
+        "étonnants"
+      ],
+      "answer": 0,
+      "explanation": "L'adverbe qui signifie 'de manière étonnante' est fait en ajoutant -ment à l'adjectif 'étonnant'."
+    }
+  ],
+  "french-1-4": [
+    {
+      "type": "qcm",
+      "question": "Maman ? Je l'ai (entendre) dire qu'elle était contente de mon travail à l'école.",
+      "options": [
+        "entendre",
+        "lire",
+        "écouter",
+        "parler"
+      ],
+      "answer": 0,
+      "explanation": "Lorsqu'on écoute quelqu'un, on entends ce qu'il dit."
+    },
+    {
+      "type": "qcm",
+      "question": "Cette mission ? Je l'ai (laisser) mettre au point par mon collaborateur.",
+      "options": [
+        "faire",
+        "laisser",
+        "prendre",
+        "dire"
+      ],
+      "answer": 1,
+      "explanation": "Laisser veut dire laisser quelqu'un faire quelque chose sans l'arrêter."
+    },
+    {
+      "type": "qcm",
+      "question": "Les enfants ? Je les ai (voir) jouer dans la cour.",
+      "options": [
+        "entendre",
+        "voir",
+        "écouter",
+        "parler"
+      ],
+      "answer": 1,
+      "explanation": "Lorsqu'on voit quelque chose, on peut le voir."
+    },
+    {
+      "type": "qcm",
+      "question": "Les paysages de la Terre ? L'aviation nous les a (faire) découvrir !",
+      "options": [
+        "faire",
+        "laisser",
+        "prendre",
+        "dire"
+      ],
+      "answer": 0,
+      "explanation": "Faire veut dire rendre quelqu'un capable de faire quelque chose."
+    },
+    {
+      "type": "qcm",
+      "question": "Ses petits ? Dès que l'hirondelle les a (voir) voleter hors du nid, elle les encourage et les porte même sur ses ailes.",
+      "options": [
+        "entendre",
+        "voir",
+        "écouter",
+        "parler"
+      ],
+      "answer": 1,
+      "explanation": "Lorsqu'on voit quelque chose, on peut le voir."
+    },
+    {
+      "type": "qcm",
+      "question": "Ces fleurs que j'ai (faire) pousser sur ma terrasse ne sont pas de mauvaises herbes.",
+      "options": [
+        "faire",
+        "laisser",
+        "prendre",
+        "dire"
+      ],
+      "answer": 0,
+      "explanation": "Faire veut dire rendre quelqu'un capable de faire quelque chose."
+    },
+    {
+      "type": "qcm",
+      "question": "Voici la belle chemise que tu as (vouloir) laver.",
+      "options": [
+        "vouloir",
+        "aimer",
+        "dire",
+        "faire"
+      ],
+      "answer": 0,
+      "explanation": "Vouloir veut dire avoir envie de quelque chose."
+    },
+    {
+      "type": "qcm",
+      "question": "Les participants ? Je les ai (entendre) se plaindre de la mauvaise qualité du matériel.",
+      "options": [
+        "entendre",
+        "voir",
+        "écouter",
+        "parler"
+      ],
+      "answer": 0,
+      "explanation": "Lorsqu'on écoute quelqu'un, on entends ce qu'il dit."
+    },
+    {
+      "type": "qcm",
+      "question": "Les filles que j'avais (apercevoir) discuter au bout de la rue, ne sont pas restées bien longtemps.",
+      "options": [
+        "apercevoir",
+        "voir",
+        "écouter",
+        "parler"
+      ],
+      "answer": 0,
+      "explanation": "Apercevoir veut dire voir quelque chose brièvement."
+    },
+    {
+      "type": "qcm",
+      "question": "Cette histoire est terrible ! Elle nous a (faire) frémir.",
+      "options": [
+        "faire",
+        "laisser",
+        "prendre",
+        "dire"
+      ],
+      "answer": 0,
+      "explanation": "Faire veut dire rendre quelqu'un capable de faire quelque chose."
+    }
+  ]
+}
