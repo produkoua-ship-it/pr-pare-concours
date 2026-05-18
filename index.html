@@ -1,88 +1,141 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Prép'Concours - Adjoint Administratif</title>
     <link rel="stylesheet" href="src/css/style.css">
-    <link rel="icon" href="assets/icons/icon-192.png" type="image/png">
-    <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+    <link rel="icon" href="/assets/icons/icon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="/assets/icons/icon-192.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"
+        id="font-link">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        id="fa-link">
+    <!-- Fallback fonts if CDN unavailable -->
+    <style id="font-fallback" media="screen">
+        @font-face {
+            font-family: 'Inter Fallback';
+            src: local('Segoe UI'), local('Tahoma'), local('Arial'), local('sans-serif');
+        }
+
+        .fa-fallback {
+            display: none;
+        }
+    </style>
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#1a237e">
-    <meta name="description" content="Préparez le concours d'Adjoint Administratif avec des cours, quiz et IA.">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
+
 <body>
     <div id="app">
         <header id="mobile-header" style="display: flex; align-items: center; justify-content: center; gap: 1rem;">
-            <img src="assets/icons/logo.png" alt="Logo Prép'Concours" style="height: 40px; width: auto; border-radius: 8px;"
-                 onerror="this.style.display='none'">
+            <img src="/assets/icons/logo.png" alt="Logo Prép'Concours"
+                style="height: 40px; width: auto; border-radius: 8px;">
             <h1 style="margin: 0;">PRÉP'CONCOURS</h1>
         </header>
 
-        <!-- Contenu chargé dynamiquement par main.js -->
         <main class="container" id="main-content">
-            <div style="text-align:center; padding: 3rem;">
-                <div style="
-                    margin: 0 auto 1.5rem;
-                    border: 4px solid #eee;
-                    border-top: 4px solid #1a237e;
-                    border-radius: 50%;
-                    width: 50px; height: 50px;
-                    animation: spin 0.8s linear infinite;
-                "></div>
-                <p style="color: #757575;">Chargement de l'application...</p>
+            <!-- Content will be injected here -->
+            <div class="welcome-section fade-in">
+                <h2>Bonjour, Futur Adjoint !</h2>
+                <p>Prêt pour votre session de révision d'aujourd'hui ?</p>
+            </div>
+
+            <div class="stats-grid fade-in">
+                <div class="stat-card">
+                    <div class="value" id="stat-progress">0%</div>
+                    <div class="label">Progression Totale</div>
+                </div>
+                <div class="stat-card">
+                    <div class="value" id="stat-score">--</div>
+                    <div class="label">Moyenne Quiz</div>
+                </div>
+            </div>
+
+            <div class="menu-grid fade-in">
+                <div class="menu-item opaj" onclick="app.navigateTo('opaj')">
+                    <i class="fas fa-balance-scale fa-2x" style="color: #1e88e5;"></i>
+                    <h3>Cours OPAJ</h3>
+                    <p>Organisation Politique, Administrative et Judiciaire de CI.</p>
+                </div>
+                <div class="menu-item french" onclick="app.navigateTo('french')">
+                    <i class="fas fa-pen-nib fa-2x" style="color: #e53935;"></i>
+                    <h3>Mise au Net</h3>
+                    <p>Orthographe, Grammaire et Conjugaison française.</p>
+                </div>
+                <div class="menu-item exam" onclick="app.navigateTo('exam')">
+                    <i class="fas fa-file-signature fa-2x" style="color: #43a047;"></i>
+                    <h3>Simulation Examen</h3>
+                    <p>Testez vos connaissances en conditions réelles.</p>
+                </div>
+                <div class="menu-item ai" onclick="app.navigateTo('ai')">
+                    <i class="fas fa-brain fa-2x" style="color: #ffb300;"></i>
+                    <h3>Assistant Intelligent</h3>
+                    <p>Questions rapides sur les points clés du syllabus.</p>
+                </div>
             </div>
         </main>
 
         <nav class="nav-bottom">
             <div class="desktop-logo">
-                <img src="assets/icons/logo.png" alt="Logo" onerror="this.style.display='none'">
+                <img src="/assets/icons/logo.png" alt="Logo">
                 <h2>PRÉP'CONCOURS</h2>
             </div>
-            <div class="nav-item active" onclick="app.navigateTo('dashboard')" aria-label="Accueil">
+            <div class="nav-item active" onclick="app.navigateTo('dashboard')">
                 <i class="fas fa-home"></i>
                 <span>Accueil</span>
             </div>
-            <div class="nav-item" onclick="app.navigateTo('courses')" aria-label="Cours">
+            <div class="nav-item" onclick="app.navigateTo('courses')">
                 <i class="fas fa-book"></i>
                 <span>Cours</span>
             </div>
-            <div class="nav-item" onclick="app.navigateTo('exam')" aria-label="Examen">
+            <div class="nav-item" onclick="app.navigateTo('exam')">
                 <i class="fas fa-graduation-cap"></i>
                 <span>Examen</span>
             </div>
-            <div class="nav-item" onclick="app.navigateTo('settings')" aria-label="Mon profil">
+            <div class="nav-item" onclick="app.navigateTo('settings')">
                 <i class="fas fa-cog"></i>
                 <span>Profil</span>
             </div>
         </nav>
     </div>
 
-    <style>
-        @keyframes spin { to { transform: rotate(360deg); } }
-    </style>
-
-    <script type="module" src="src/js/main.js"></script>
+    <script src="src/js/main.js" type="module"></script>
     <script>
-        // Forcer la désinscription du Service Worker et nettoyer le cache
+        // Register service worker for offline support
         if ('serviceWorker' in navigator) {
-            navigator.serviceWorker.getRegistrations().then(registrations => {
-                registrations.forEach(reg => reg.unregister());
-            });
-            caches.keys().then(keys => keys.forEach(k => caches.delete(k)));
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('sw.js')
-                    .then(reg => console.log('✅ Service Worker enregistré:', reg.scope))
-                    .catch(err => console.warn('⚠️ SW non enregistré:', err));
+                navigator.serviceWorker.register('/sw.js');
             });
         }
+
+        // Detect if fonts loaded from CDN, fallback to system fonts
+        document.getElementById('font-link').addEventListener('error', function () {
+            document.documentElement.style.setProperty('--font-main', "'Segoe UI', Tahoma, Arial, sans-serif");
+        });
+
+        // Detect if Font Awesome failed to load, show fallback icons
+        window.addEventListener('load', function () {
+            var testIcon = document.createElement('i');
+            testIcon.className = 'fas fa-home';
+            testIcon.style.display = 'none';
+            document.body.appendChild(testIcon);
+            var faLoaded = window.getComputedStyle(testIcon).fontFamily !== '';
+            document.body.removeChild(testIcon);
+
+            if (!faLoaded) {
+                // If Font Awesome failed, load inline fallback icons
+                var link = document.getElementById('fa-link');
+                if (link) link.disabled = true;
+                document.querySelectorAll('.fa-fallback').forEach(function (el) {
+                    el.style.display = 'inline';
+                });
+            }
+        });
     </script>
 </body>
+
 </html>

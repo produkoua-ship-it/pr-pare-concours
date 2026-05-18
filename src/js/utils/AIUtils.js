@@ -1,173 +1,241 @@
 export const AIUtils = {
+    isOnline() {
+        return navigator.onLine;
+    },
+
     normalize(text) {
-        if (!text) return '';
-        return text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        if (!text) return "";
+        return text.toLowerCase()
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "");
     },
 
     async getRandomTip() {
+        if (!this.isOnline()) {
+            return { topic: "Conseil", content: "Révisez régulièrement les cours déjà téléchargés. Tout est disponible hors ligne !", source: "Mode hors ligne" };
+        }
         try {
             const response = await fetch('/src/data/opaj.json');
-            if (!response.ok) throw new Error('Fetch failed');
             const data = await response.json();
-            if (!data || data.length === 0) throw new Error('Empty data');
+            if (!data || data.length === 0) return { topic: "Conseil", content: "Réviser régulièrement est la clé du succès !", source: "Système" };
+
             const chapter = data[Math.floor(Math.random() * data.length)];
-            if (!chapter.sections?.length) return { topic: chapter.title, content: 'Découvrez ce chapitre dans vos cours.', source: chapter.title };
+            if (!chapter.sections || chapter.sections.length === 0) return { topic: chapter.title, content: "Découvrez ce chapitre dans vos cours.", source: chapter.title };
+
             const section = chapter.sections[Math.floor(Math.random() * chapter.sections.length)];
-            if (!section.paragraphs?.length) return { topic: section.title, content: 'Découvrez cette section dans vos cours.', source: chapter.title };
+            if (!section.paragraphs || section.paragraphs.length === 0) return { topic: section.title, content: "Découvrez cette section dans vos cours.", source: chapter.title };
+
             const para = section.paragraphs[Math.floor(Math.random() * section.paragraphs.length)];
+
             return {
                 topic: para.title || section.title,
-                content: (para.content?.length > 0) ? para.content[0] : 'Révisez régulièrement !',
+                content: (para.content && para.content.length > 0) ? para.content[0] : "Réviser régulièrement est la clé du succès !",
                 source: chapter.title
             };
         } catch (e) {
-            return { topic: 'Conseil', content: 'Réviser régulièrement est la clé du succès !', source: 'Système' };
+            return { topic: "Conseil", content: "Réviser régulièrement est la clé du succès !", source: "Système" };
         }
     },
 
     async askQuestion(query) {
         const normQuery = this.normalize(query);
         if (!normQuery) return [];
-        try {
-            const [opajRes, frenchRes] = await Promise.all([
-                fetch('/src/data/opaj.json'),
-                fetch('/src/data/french.json')
-            ]);
-            if (!opajRes.ok || !frenchRes.ok) throw new Error('Fetch error');
-            const [opaj, french] = await Promise.all([opajRes.json(), frenchRes.json()]);
 
-            let results = [];
-            opaj.forEach(c => {
-                const cTitle = this.normalize(c.title);
-                (c.sections || []).forEach(s => {
-                    const sTitle = this.normalize(s.title);
-                    (s.paragraphs || []).forEach(p => {
-                        const pTitle = this.normalize(p.title || '');
-                        const pContent = (p.content || []).map(l => this.normalize(l)).join(' ');
-                        let score = 0;
-                        if (cTitle.includes(normQuery)) score += 5;
-                        if (sTitle.includes(normQuery)) score += 10;
-                        if (pTitle.includes(normQuery)) score += 15;
-                        if (pContent.includes(normQuery)) score += 20;
-                        if (score > 0) results.push({ title: p.title || s.title || c.title, content: (p.content || []).slice(0, 2), score, category: 'OPAJ' });
-                    });
-                });
-            });
-            french.forEach(p => {
-                const pTitle = this.normalize(p.title);
-                (p.lecons || []).forEach(l => {
-                    const lTitle = this.normalize(l.title);
-                    const lContent = (l.content || []).map(line => this.normalize(line)).join(' ');
+        const opaj = await (await fetch('/src/data/opaj.json')).json();
+        const french = await (await fetch('/src/data/french.json')).json();
+
+        let results = [];
+
+        // Search OPAJ
+        opaj.forEach(c => {
+            const cTitle = this.normalize(c.title);
+            c.sections.forEach(s => {
+                const sTitle = this.normalize(s.title);
+                s.paragraphs.forEach(p => {
+                    const pTitle = this.normalize(p.title);
+                    const pContent = p.content.map(l => this.normalize(l)).join(" ");
+
                     let score = 0;
-                    if (pTitle.includes(normQuery)) score += 5;
-                    if (lTitle.includes(normQuery)) score += 15;
-                    if (lContent.includes(normQuery)) score += 20;
-                    if (score > 0) results.push({ title: l.title || p.title, content: (l.content || []).slice(0, 2), score, category: 'Français' });
+                    if (cTitle.includes(normQuery)) score += 5;
+                    if (sTitle.includes(normQuery)) score += 10;
+                    if (pTitle.includes(normQuery)) score += 15;
+                    if (pContent.includes(normQuery)) score += 20;
+
+                    if (score > 0) {
+                        results.push({
+                            title: p.title || s.title || c.title,
+                            content: p.content.slice(0, 2),
+                            score: score,
+                            category: 'OPAJ'
+                        });
+                    }
                 });
             });
-            return results.sort((a, b) => b.score - a.score).slice(0, 5);
-        } catch (e) {
-            console.error('Erreur askQuestion:', e);
-            return [];
-        }
+        });
+
+        // Search French
+        french.forEach(p => {
+            const pTitle = this.normalize(p.title);
+            p.lecons.forEach(l => {
+                const lTitle = this.normalize(l.title);
+                const lContent = l.content.map(line => this.normalize(line)).join(" ");
+
+                let score = 0;
+                if (pTitle.includes(normQuery)) score += 5;
+                if (lTitle.includes(normQuery)) score += 15;
+                if (lContent.includes(normQuery)) score += 20;
+
+                if (score > 0) {
+                    results.push({
+                        title: l.title || p.title,
+                        content: l.content.slice(0, 2),
+                        score: score,
+                        category: 'Français'
+                    });
+                }
+            });
+        });
+
+        // Sort by score and take top 5
+        return results
+            .sort((a, b) => b.score - a.score)
+            .slice(0, 5);
     },
 
-    // ⚠️ SÉCURITÉ : Cette clé doit être déplacée côté serveur (proxy/API route).
-    // Ne jamais laisser une clé API dans le code client en production !
+    // Integration with Groq API (Llama 3.1 8B Instant)
     async _callAI(prompt, systemPrompt = "Tu es Prof Conco, un expert en pédagogie pour les concours administratifs en Côte d'Ivoire.") {
-        const apiKey = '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';
-        const endpoint = 'https://api.groq.com/openai/v1/chat/completions';
+        if (!this.isOnline()) {
+            throw new Error("offline");
+        }
+        const apiKey = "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";
+        const endpoint = "https://api.groq.com/openai/v1/chat/completions";
+
         try {
+            const controller = new AbortController();
+            const timeout = setTimeout(() => controller.abort(), 15000);
+
             const response = await fetch(endpoint, {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${apiKey}` },
+                signal: controller.signal,
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Authorization': `Bearer ${apiKey}`
+                },
                 body: JSON.stringify({
-                    model: 'llama-3.1-8b-instant',
-                    max_tokens: 1000,
+                    model: "llama-3.1-8b-instant",
                     messages: [
-                        { role: 'system', content: systemPrompt },
-                        { role: 'user', content: prompt }
+                        { role: "system", content: systemPrompt },
+                        { role: "user", content: prompt }
                     ],
                     temperature: 0.7
                 })
             });
+            clearTimeout(timeout);
+
             if (!response.ok) {
-                const err = await response.json().catch(() => ({}));
-                throw new Error(err.error?.message || `HTTP ${response.status}`);
+                const errorData = await response.json();
+                console.error("Groq API Error:", errorData);
+                throw new Error(errorData.error?.message || "Erreur Groq");
             }
+
             const data = await response.json();
-            return data.choices?.[0]?.message?.content || null;
+            return data.choices[0].message.content;
         } catch (error) {
-            console.error('Erreur API Groq:', error);
-            return null; // On retourne null au lieu de throw pour ne pas bloquer l'UI
+            console.error("AI Integration Error (Groq):", error);
+            throw error;
         }
     },
 
     async getPedagogicalResponse(question, lessonContext) {
+        if (!this.isOnline()) {
+            return "<p><strong>🔌 Mode hors ligne</strong></p><p>Le professeur a besoin d'une connexion Internet pour répondre à vos questions personnalisées.</p><p>En attendant, continuez à réviser les cours et quiz qui sont déjà disponibles hors ligne !</p>";
+        }
         const results = await this.askQuestion(question);
-        const relatedText = results.length > 0 ? results[0].content.join(' ') : '';
-        const systemPrompt = "Tu es 'Prof Conco', un assistant bienveillant pour le concours d'Adjoint Administratif. Réponds en HTML basique (<p>, <strong>, <br>). Pas de Markdown. CONSIGNES : Fais des phrases très courtes. Aère énormément ton texte en faisant de petits paragraphes et en sautant des lignes.";
+        const relatedText = results.length > 0 ? results[0].content.join(' ') : "";
+
+        const systemPrompt = "Tu es 'Prof Conco', un assistant bienveillant pour le concours d'Adjoint Administratif. Réponds en HTML basique (<strong>, <br>). Pas de Markdown.";
         const prompt = `Contexte : ${lessonContext}\nSupport : ${relatedText}\nQuestion de l'élève : ${question}`;
-        const result = await this._callAI(prompt, systemPrompt);
-        return result || "Désolé, Prof Conco est momentanément indisponible. Réessayez dans quelques instants.";
+
+        try {
+            return await this._callAI(prompt, systemPrompt);
+        } catch (e) {
+            if (!this.isOnline()) {
+                return "<p><strong>🔌 Mode hors ligne</strong></p><p>Le professeur a besoin d'une connexion Internet.</p>";
+            }
+            return "Désolé, Prof Conco est momentanément indisponible. Veuillez réessayer plus tard.";
+        }
     },
 
     async getDeepExplanation(lessonTitle, lessonContent) {
-        const systemPrompt = `Tu es "Prof Concour", un expert en vulgarisation pédagogique extrême. Ton public cible est un enfant de 10 ans qui a beaucoup de mal à comprendre et à retenir les choses. 
-Ton but est de vulgariser le cours de manière ultra-simple, ludique et imagée.
+        if (!this.isOnline()) {
+            return "<p><strong>🔌 Mode hors ligne</strong></p><p>L'explication détaillée par Prof Concour nécessite une connexion Internet.</p><p>Continuez à lire attentivement le cours ci-dessus. La relecture est une excellente méthode d'apprentissage !</p>";
+        }
+        const systemPrompt = `Tu es "Prof Concour", un expert en vulgarisation pédagogique. Ton but est d'expliquer des cours complexes à des élèves qui ont de grandes difficultés de compréhension.
 
-CONSIGNES STRICTES :
-1. INTERDICTION DE RECOPIER LE COURS. Tu dois réécrire l'explication avec tes propres mots, très simples.
-2. Utilise le vocabulaire d'un enfant de 10 ans. Des phrases courtes. Pas de jargon compliqué.
-3. Ne donne JAMAIS les corrections ou les réponses aux exercices. Explique la THÉORIE uniquement.
-4. AÈRE TON TEXTE AU MAXIMUM. Fais des paragraphes très courts (1 ou 2 phrases maximum). Saute toujours une ligne (utilise <br><br> ou des balises <p>) entre chaque nouvelle idée.
+Utilise un langage simple, des images parlantes et une structure très claire.
 
-Structure obligatoire (HTML uniquement, pas de Markdown) :
+CONSIGNE STRICTE : Ne donne JAMAIS les corrections ou les réponses aux exercices du cours. Ton rôle est d'expliquer la THÉORIE pour que l'élève puisse trouver la réponse par lui-même.
 
-<h1>📖 1. L'Histoire Super Facile</h1>
-- Raconte le concept comme une petite histoire ou avec une comparaison très simple et amusante de la vie de tous les jours en Côte d'Ivoire (ex: faire le marché, jouer au football, préparer l'attiéké).
-- Utilise des listes à puces pour que ça soit aéré.
-- Mets en <strong>gras</strong> les mots clés importants (maximum 3 ou 4 mots à retenir).
-- Espace énormément tes phrases.
+Structure obligatoire de ta réponse (en HTML uniquement) :
 
-<h1>💡 2. Le Secret pour Comprendre</h1>
-- Donne une petite astuce, un moyen mnémotechnique ou un petit secret pour retenir la leçon sans effort.
+<h1>📖 1. La Leçon "Version Facile"</h1>
+- Explique les concepts comme à un débutant.
+- Utilise des listes à puces pour ne pas surcharger le texte.
+- Mets en gras (<strong>notion</strong>) les mots clés.
+- Donne un exemple de la vie quotidienne en Côte d'Ivoire.
 
-<h1>🧠 3. Le Petit Jeu Rapide</h1>
-- Pose 2 petites devinettes très faciles pour voir s'il a compris.`;
-        const prompt = `Cours à simplifier :\nTitre : "${lessonTitle}"\nContenu : "${lessonContent.substring(0, 2500)}"`;
-        const result = await this._callAI(prompt, systemPrompt);
-        return result || "<p>Désolé, Prof Concour est momentanément indisponible. Veuillez réessayer.</p>";
+<h1>💡 2. Guide pour réussir l'exercice</h1>
+- Explique la méthode à suivre pour résoudre l'exercice présent dans le cours.
+- Donne des indices, mais SURTOUT PAS la réponse.
+
+<h1>🧠 3. Défi Rapide</h1>
+- Pose 2 petites questions de réflexion pour vérifier que l'élève a compris la base.`;
+
+        const prompt = `Cours à simplifier :
+Titre : "${lessonTitle}"
+Contenu : "${lessonContent.substring(0, 2500)}"`;
+
+        try {
+            return await this._callAI(prompt, systemPrompt);
+        } catch (e) {
+            if (!this.isOnline()) {
+                return "<p><strong>🔌 Mode hors ligne</strong></p><p>L'explication détaillée nécessite une connexion Internet.</p>";
+            }
+            return "Désolé, Prof Concour n'a pas pu simplifier ce cours pour le moment.";
+        }
     },
 
     async structureExercise(rawText) {
-        const systemPrompt = `Tu es "Prof Concour", un professeur très patient et affectueux. 
-Ta mission : Créer un exercice interactif basé sur ce texte, avec des explications extrêmement simples pour un enfant de 10 ans.
+        if (!this.isOnline()) {
+            return null;
+        }
+        const systemPrompt = `Tu es Prof Concour. Adapte le format à CHAQUE type d'exercice.
 
-FORMATS OBLIGATOIRES :
-1. QCM : "answer" est un index numérique.
-2. ORDONNANCEMENT : "answer" est un tableau d'index.
-3. RELIER : "options": { "left": [...], "right": [...] }, "answer": [[0,1],[1,0]]
+FORMATS :
+1. QCM : Pour choix unique. "answer" est un index.
+2. ORDONNANCEMENT : Pour texte à trous ou suite logique. "answer" est un tableau d'index.
+3. RELIER (Matching) : Pour associer des éléments.
+   Structure pour RELIER :
+   "options": { "left": ["A", "B"], "right": ["1", "2"] }
+   "answer": [[0,1], [1,0]] // Indice gauche relié à indice droit
 
-CONSEIL MOBILE : Si un exercice "Relier" est trop long, divise-le en plusieurs QCM simples.
+CONSEIL MOBILE : Si un exercice de type "Relier" est trop long, divise-le en plusieurs QCM simples (ex: "Qu'est-ce qui va avec A ?").
 
-RÈGLE ABSOLUE POUR L'EXPLICATION :
-- Tu DOIS OBLIGATOIREMENT fournir un champ "explanation" pour CHAQUE question.
-- L'explication doit être très simple, comme pour un ENFANT DE 10 ANS (mots très simples, petites analogies). Ne laisse JAMAIS ce champ vide.
+Réponds UNIQUEMENT en JSON :
+{ "questions": [{ "type": "qcm|order|match", "question": "...", "options": ..., "answer": ..., "explanation": "..." }] }`;
 
-Réponds UNIQUEMENT en JSON valide :
-{ "questions": [{ "type": "qcm|order|match", "question": "...", "options": ..., "answer": ..., "explanation": "Ton explication pédagogique ici..." }] }`;
-        const prompt = `Crée le module interactif pour cet exercice :\n"${rawText}"`;
+        const prompt = `Crée le module interactif idéal pour cet exercice :\n"${rawText}"`;
+
         try {
             const responseText = await this._callAI(prompt, systemPrompt);
-            if (!responseText) return null;
             const firstBrace = responseText.indexOf('{');
             const lastBrace = responseText.lastIndexOf('}');
             if (firstBrace === -1 || lastBrace === -1) return null;
-            return JSON.parse(responseText.substring(firstBrace, lastBrace + 1));
+            const jsonText = responseText.substring(firstBrace, lastBrace + 1);
+            return JSON.parse(jsonText);
         } catch (error) {
-            console.error('Erreur parsing exercice IA:', error);
             return null;
         }
     }
 };
+
